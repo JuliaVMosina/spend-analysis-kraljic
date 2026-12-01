@@ -1,0 +1,22 @@
+category_id,category,spend_group,criticality,market_concentration,switching_cost,lead_time_risk,geo_risk,price_volatility,spend,n_suppliers,spend_score,profit_impact,supply_risk,quadrant,off_contract_share,spend_share,savings_potential,maverick_savings
+C01,PCBA / EMS,Direct,5,3,5,3,4,2,18744797.03,2,5,5.0,3.55,Strategic,0.012,0.4207,374895.94060000003,11246.878218000002
+C02,Chipsets (SoC),Direct,5,5,5,5,4,3,5656418.4,2,5,5.0,4.65,Strategic,0.0,0.1269,113128.36800000002,0.0
+C03,Memory (DRAM / eMMC),Direct,4,4,3,4,4,5,2143525.94,2,4,4.0,3.85,Strategic,0.0,0.0481,42870.5188,0.0
+C04,Power supplies,Direct,4,2,2,2,3,2,2624981.61,3,5,4.7,2.15,Leverage,0.005,0.0589,157498.89659999998,656.2454025000001
+C05,Plastic enclosures,Direct,3,2,3,2,3,2,1632610.13,4,4,3.7,2.4,Leverage,0.0,0.0366,97956.60779999998,0.0
+C06,Remote controls,Direct,3,2,2,2,3,2,1508358.1300000001,3,4,3.7,2.15,Leverage,0.08,0.0338,90501.4878,6033.432520000001
+C07,Cables,Direct,2,1,1,2,3,3,1017101.66,6,3,2.7,1.7,Non-critical,0.075,0.0228,40684.0664,3814.1312250000005
+C08,Wi-Fi / RF modules,Direct,5,5,4,4,4,2,516812.83,1,2,2.9,4.1,Bottleneck,0.0,0.0116,0.0,0.0
+C09,Tuner modules,Direct,4,4,4,4,4,2,383927.12,1,2,2.6,3.8,Bottleneck,0.0,0.0086,0.0,0.0
+C10,Connectors,Direct,2,2,2,2,3,2,502535.34,3,2,2.0,2.15,Non-critical,0.083,0.0113,20101.4136,2085.521661
+C11,Metal parts,Direct,2,2,2,1,1,3,529637.93,2,2,2.0,1.75,Non-critical,0.0,0.0119,21185.517200000002,0.0
+C12,Packaging,Direct,2,1,1,1,1,2,987286.65,9,3,2.7,1.1,Non-critical,0.15,0.0222,39491.466,7404.649875
+C13,Certification & testing,Direct,5,4,4,3,2,1,305438.15,1,1,2.2,3.2,Bottleneck,0.0,0.0069,0.0,0.0
+C14,Logistics & freight,Indirect,4,2,2,2,3,4,3094860.5,7,5,4.7,2.35,Leverage,0.1,0.0695,185691.63,15474.3025
+C15,IT hardware & software,Indirect,3,2,2,1,2,2,1361438.62,12,4,3.7,1.8,Leverage,0.429,0.0306,81686.3172,29202.858399000004
+C16,Marketing & events,Indirect,2,1,1,1,1,2,1008601.56,18,3,2.7,1.1,Non-critical,0.673,0.0226,40344.0624,33939.44249400001
+C17,Consulting & services,Indirect,2,1,2,1,1,1,756778.24,10,3,2.7,1.25,Non-critical,0.512,0.017,30271.1296,19373.522944
+C18,Temporary staff,Indirect,2,1,2,1,1,2,664097.19,4,2,2.0,1.35,Non-critical,0.154,0.0149,26563.8876,5113.548363
+C19,Facilities & maintenance (MRO),Indirect,2,1,1,1,1,2,593096.02,22,2,2.0,1.1,Non-critical,0.652,0.0133,23723.8408,19334.930252000002
+C20,Travel,Indirect,1,1,1,1,1,3,380194.86,6,2,1.7,1.2,Non-critical,0.313,0.0085,15207.794399999999,5950.049559
+C21,Office supplies,Indirect,1,1,1,1,1,1,148864.74,14,1,1.0,1.0,Non-critical,0.619,0.0033,5954.589599999999,4607.363703

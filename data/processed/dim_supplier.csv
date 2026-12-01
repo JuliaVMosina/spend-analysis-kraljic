@@ -1,0 +1,133 @@
+supplier_id,supplier_name,category_id,country,region,payment_terms_days,framework_agreement
+V001,Supplier A (EMS),C01,China,Asia,90,Yes
+V002,EMS second source (Vietnam),C01,Vietnam,Asia,45,Yes
+V003,Supplier D (Chipset),C02,Taiwan,Asia,90,Yes
+V004,Supplier E (Chipset 2nd),C02,Taiwan,Asia,90,Yes
+V005,Memory supplier 1,C03,Estonia,Europe,60,Yes
+V006,Memory supplier 2,C03,Taiwan,Asia,60,Yes
+V007,Supplier C (Power),C04,Taiwan,Asia,90,Yes
+V008,Power supplies supplier 2,C04,Vietnam,Asia,45,Yes
+V009,Power supplies supplier 3,C04,Taiwan,Asia,30,Yes
+V010,Supplier F (Plastics),C05,China,Asia,60,Yes
+V011,Plastic enclosures supplier 2,C05,Taiwan,Asia,45,Yes
+V012,Plastic enclosures supplier 3,C05,Vietnam,Asia,45,Yes
+V013,Plastic enclosures supplier 4,C05,Finland,Europe,45,Yes
+V014,Supplier I (Remotes),C06,China,Asia,90,Yes
+V015,Remote controls supplier 2,C06,Taiwan,Asia,60,No
+V016,Remote controls supplier 3,C06,Poland,Europe,60,Yes
+V017,Supplier B (Cables),C07,China,Asia,45,Yes
+V018,Cables supplier 2,C07,Poland,Europe,45,Yes
+V019,Cables supplier 3,C07,Malaysia,Asia,45,No
+V020,Cables supplier 4,C07,Estonia,Europe,60,Yes
+V021,Cables supplier 5,C07,Vietnam,Asia,60,Yes
+V022,Cables supplier 6,C07,Poland,Europe,60,Yes
+V023,Wi-Fi supplier 1,C08,Estonia,Europe,90,Yes
+V024,Tuner modules supplier 1,C09,China,Asia,60,Yes
+V025,Supplier J (Connectors),C10,Malaysia,Asia,30,Yes
+V026,Connectors supplier 2,C10,Estonia,Europe,90,No
+V027,Connectors supplier 3,C10,Estonia,Europe,60,Yes
+V028,Supplier G (Metal),C11,Poland,Europe,60,Yes
+V029,Metal parts supplier 2,C11,China,Asia,90,Yes
+V030,Supplier H (Packaging),C12,Estonia,Europe,90,Yes
+V031,Packaging supplier 2,C12,Taiwan,Asia,30,Yes
+V032,Packaging supplier 3,C12,Estonia,Europe,30,No
+V033,Packaging supplier 4,C12,China,Asia,60,Yes
+V034,Packaging supplier 5,C12,China,Asia,90,Yes
+V035,Packaging supplier 6,C12,Vietnam,Asia,60,Yes
+V036,Packaging supplier 7,C12,Finland,Europe,60,Yes
+V037,Packaging supplier 8,C12,Malaysia,Asia,90,Yes
+V038,Packaging supplier 9,C12,Malaysia,Asia,30,Yes
+V039,Certification supplier 1,C13,Finland,Europe,30,Yes
+V040,Logistics supplier 1,C14,Finland,Europe,14,Yes
+V041,Logistics supplier 2,C14,Finland,Europe,21,Yes
+V042,Logistics supplier 3,C14,Finland,Europe,45,No
+V043,Logistics supplier 4,C14,Finland,Europe,21,Yes
+V044,Logistics supplier 5,C14,Finland,Europe,21,No
+V045,Logistics supplier 6,C14,Germany,Europe,30,No
+V046,Logistics supplier 7,C14,Germany,Europe,30,No
+V047,IT hardware supplier 1,C15,Germany,Europe,30,Yes
+V048,IT hardware supplier 2,C15,Germany,Europe,21,No
+V049,IT hardware supplier 3,C15,Germany,Europe,14,Yes
+V050,IT hardware supplier 4,C15,Finland,Europe,45,No
+V051,IT hardware supplier 5,C15,Finland,Europe,14,No
+V052,IT hardware supplier 6,C15,Germany,Europe,30,No
+V053,IT hardware supplier 7,C15,Finland,Europe,21,No
+V054,IT hardware supplier 8,C15,Estonia,Europe,30,No
+V055,IT hardware supplier 9,C15,Finland,Europe,14,Yes
+V056,IT hardware supplier 10,C15,Estonia,Europe,30,No
+V057,IT hardware supplier 11,C15,Finland,Europe,30,Yes
+V058,IT hardware supplier 12,C15,Germany,Europe,30,No
+V059,Marketing supplier 1,C16,Germany,Europe,30,Yes
+V060,Marketing supplier 2,C16,Finland,Europe,14,No
+V061,Marketing supplier 3,C16,Sweden,Europe,14,No
+V062,Marketing supplier 4,C16,Finland,Europe,45,Yes
+V063,Marketing supplier 5,C16,Germany,Europe,21,Yes
+V064,Marketing supplier 6,C16,Finland,Europe,30,No
+V065,Marketing supplier 7,C16,Finland,Europe,21,No
+V066,Marketing supplier 8,C16,Finland,Europe,14,No
+V067,Marketing supplier 9,C16,Estonia,Europe,45,Yes
+V068,Marketing supplier 10,C16,Sweden,Europe,30,No
+V069,Marketing supplier 11,C16,Sweden,Europe,14,No
+V070,Marketing supplier 12,C16,Finland,Europe,30,No
+V071,Marketing supplier 13,C16,Sweden,Europe,21,No
+V072,Marketing supplier 14,C16,Finland,Europe,45,Yes
+V073,Marketing supplier 15,C16,Germany,Europe,14,No
+V074,Marketing supplier 16,C16,Sweden,Europe,30,No
+V075,Marketing supplier 17,C16,Finland,Europe,21,Yes
+V076,Marketing supplier 18,C16,Germany,Europe,30,Yes
+V077,Consulting supplier 1,C17,Finland,Europe,21,Yes
+V078,Consulting supplier 2,C17,Sweden,Europe,30,No
+V079,Consulting supplier 3,C17,Finland,Europe,14,Yes
+V080,Consulting supplier 4,C17,Finland,Europe,14,Yes
+V081,Consulting supplier 5,C17,Estonia,Europe,14,Yes
+V082,Consulting supplier 6,C17,Estonia,Europe,14,Yes
+V083,Consulting supplier 7,C17,Germany,Europe,30,No
+V084,Consulting supplier 8,C17,Germany,Europe,21,No
+V085,Consulting supplier 9,C17,Finland,Europe,21,No
+V086,Consulting supplier 10,C17,Finland,Europe,30,No
+V087,Temporary staff supplier 1,C18,Finland,Europe,30,Yes
+V088,Temporary staff supplier 2,C18,Germany,Europe,14,Yes
+V089,Temporary staff supplier 3,C18,Estonia,Europe,30,No
+V090,Temporary staff supplier 4,C18,Sweden,Europe,14,Yes
+V091,Facilities supplier 1,C19,Germany,Europe,21,Yes
+V092,Facilities supplier 2,C19,Finland,Europe,45,No
+V093,Facilities supplier 3,C19,Estonia,Europe,14,No
+V094,Facilities supplier 4,C19,Germany,Europe,14,No
+V095,Facilities supplier 5,C19,Germany,Europe,30,No
+V096,Facilities supplier 6,C19,Finland,Europe,14,No
+V097,Facilities supplier 7,C19,Finland,Europe,14,Yes
+V098,Facilities supplier 8,C19,Sweden,Europe,21,No
+V099,Facilities supplier 9,C19,Sweden,Europe,14,No
+V100,Facilities supplier 10,C19,Estonia,Europe,30,Yes
+V101,Facilities supplier 11,C19,Finland,Europe,21,Yes
+V102,Facilities supplier 12,C19,Finland,Europe,21,No
+V103,Facilities supplier 13,C19,Finland,Europe,21,Yes
+V104,Facilities supplier 14,C19,Germany,Europe,45,No
+V105,Facilities supplier 15,C19,Germany,Europe,14,No
+V106,Facilities supplier 16,C19,Estonia,Europe,14,Yes
+V107,Facilities supplier 17,C19,Finland,Europe,30,Yes
+V108,Facilities supplier 18,C19,Finland,Europe,45,No
+V109,Facilities supplier 19,C19,Finland,Europe,14,No
+V110,Facilities supplier 20,C19,Germany,Europe,30,Yes
+V111,Facilities supplier 21,C19,Finland,Europe,30,No
+V112,Facilities supplier 22,C19,Finland,Europe,21,No
+V113,Travel supplier 1,C20,Sweden,Europe,14,Yes
+V114,Travel supplier 2,C20,Estonia,Europe,14,No
+V115,Travel supplier 3,C20,Germany,Europe,21,No
+V116,Travel supplier 4,C20,Estonia,Europe,21,No
+V117,Travel supplier 5,C20,Finland,Europe,14,Yes
+V118,Travel supplier 6,C20,Germany,Europe,45,No
+V119,Office supplies supplier 1,C21,Finland,Europe,14,Yes
+V120,Office supplies supplier 2,C21,Finland,Europe,14,No
+V121,Office supplies supplier 3,C21,Sweden,Europe,30,No
+V122,Office supplies supplier 4,C21,Finland,Europe,30,No
+V123,Office supplies supplier 5,C21,Finland,Europe,30,No
+V124,Office supplies supplier 6,C21,Finland,Europe,21,No
+V125,Office supplies supplier 7,C21,Finland,Europe,30,Yes
+V126,Office supplies supplier 8,C21,Finland,Europe,14,No
+V127,Office supplies supplier 9,C21,Estonia,Europe,30,Yes
+V128,Office supplies supplier 10,C21,Estonia,Europe,14,No
+V129,Office supplies supplier 11,C21,Estonia,Europe,21,No
+V130,Office supplies supplier 12,C21,Finland,Europe,30,No
+V131,Office supplies supplier 13,C21,Estonia,Europe,14,No
+V132,Office supplies supplier 14,C21,Finland,Europe,45,Yes
